@@ -1,0 +1,135 @@
+{
+  "version": "0.4.0",
+  "release": "real-data cleanup",
+  "verified_unchanged": {
+    "demo_free/ollama_backend.py": {
+      "current_path": "src/lanthia/ollama.py",
+      "sha256": "1651f7542c1fc0aa28a8955b2d39da371e15fbf2baed3f099e6892dea6e71568",
+      "unchanged": true
+    },
+    "knowledge/README.md": {
+      "current_path": "knowledge/README.md",
+      "sha256": "19f2cac0db606a47ee745694e53c2ffc4e5ef124948bbe851d8376bc045c972d",
+      "unchanged": true
+    },
+    "knowledge/import_markers.py": {
+      "current_path": "knowledge/import_markers.py",
+      "sha256": "14dd978c8da4ce9a0e9e4244507f04e65a4acfef44ca6c4ea60a22f99b74351d",
+      "unchanged": true
+    },
+    "knowledge/starter_markers.tsv": {
+      "current_path": "knowledge/starter_markers.tsv",
+      "sha256": "a7d9c10bdb1da37e8fdc1de3bc94098c7ab5c43dab90a7d33a5f99724ff0adb0",
+      "unchanged": true
+    },
+    "src/lanthia/ablation.py": {
+      "current_path": "src/lanthia/ablation.py",
+      "sha256": "bd7152983e4706f1d442371d901914f6d42b49ddfc533f5de772ee13f7430b4d",
+      "unchanged": true
+    },
+    "src/lanthia/agents.py": {
+      "current_path": "src/lanthia/agents.py",
+      "sha256": "d4e740b76f1210305fce3dcc4e6adfdd012c93f07ed6ef49abb5595726dd6cf2",
+      "unchanged": true
+    },
+    "src/lanthia/backends.py": {
+      "current_path": "src/lanthia/backends.py",
+      "sha256": "ff962d29ee5c42409420d769a8b63779713c8128c8f4c3419939474ea3060e5d",
+      "unchanged": true
+    },
+    "src/lanthia/benchmark.py": {
+      "current_path": "src/lanthia/benchmark.py",
+      "sha256": "d3ebf7852a8844c9dfe8d5385de12c9361a50e22061379a403e1b3f172ac8ffd",
+      "unchanged": true
+    },
+    "src/lanthia/blind_programs.py": {
+      "current_path": "src/lanthia/blind_programs.py",
+      "sha256": "8aaa9b87715397ae83ae2c4c13420c9229528b6375947326158a356455e122b1",
+      "unchanged": true
+    },
+    "src/lanthia/calibrator.py": {
+      "current_path": "src/lanthia/calibrator.py",
+      "sha256": "6c8c5ac3aca44b33f9b9cb6e7bfe0fd1195a75474ae4e8969be1244e2ee97dfe",
+      "unchanged": true
+    },
+    "src/lanthia/cli.py": {
+      "current_path": "src/lanthia/cli.py",
+      "sha256": "653ce6c133c59d0df3850379347fdc580c17bfec344b2c2c63e7e0ec312e9b47",
+      "unchanged": true
+    },
+    "src/lanthia/heterogeneity.py": {
+      "current_path": "src/lanthia/heterogeneity.py",
+      "sha256": "0420805a25661f8a52e82acd093476238ac0dc45e3b0e7a86f060a887bfeb58f",
+      "unchanged": true
+    },
+    "src/lanthia/hypotheses.py": {
+      "current_path": "src/lanthia/hypotheses.py",
+      "sha256": "0327881b5d1ed4ff64f46493c8395003ebd7c3efd3dda4d7f7772657c2337961",
+      "unchanged": true
+    },
+    "src/lanthia/knowledge.py": {
+      "current_path": "src/lanthia/knowledge.py",
+      "sha256": "f14241333d340cceec9f1536381fd3b9bbfec3a8f4da968af0308fbc1ddf3a5a",
+      "unchanged": true
+    },
+    "src/lanthia/prompts.py": {
+      "current_path": "src/lanthia/prompts.py",
+      "sha256": "ac0ee29ec2b324c712d3a6454a3ab7717eb148cdf7da53b6ce57d1e39e418d4e",
+      "unchanged": true
+    },
+    "src/lanthia/receiver.py": {
+      "current_path": "src/lanthia/receiver.py",
+      "sha256": "584c0056764b73e553f2ddd7819798428c763dcfd6808b0b2ee2a403db4fbe5a",
+      "unchanged": true
+    },
+    "src/lanthia/schemas.py": {
+      "current_path": "src/lanthia/schemas.py",
+      "sha256": "ece8292eb066f0417f48ef5f5f2ac14fb511d284ebe4510bdcd66b6f36dbfa75",
+      "unchanged": true
+    },
+    "src/lanthia/simulation.py": {
+      "current_path": "src/lanthia/simulation.py",
+      "sha256": "cb7d18ad51e75fe4cbb3949f0a9a9117959e5a76b44ae90c6cdf5ff825dd2b46",
+      "unchanged": true
+    },
+    "src/lanthia/workflow.py": {
+      "current_path": "src/lanthia/workflow.py",
+      "sha256": "8823eb33ac2d6567b7bb1bfd5185304d73d884e8ab2f2e41e10975aeabb5e6b3",
+      "unchanged": true
+    },
+    "src/lanthia/knowledge_benchmark.py": {
+      "current_path": "src/lanthia/knowledge_benchmark.py",
+      "sha256": "14503e2a2fd424d128b92da7712126e80c9ec0dbc3ec564cc1aafe6d20b04762",
+      "unchanged": true
+    },
+    "demo_free/demo_free.ipynb": {
+      "current_path": "demo_free/demo_free.ipynb",
+      "sha256": "836e9a70081d134ac05f9e7cd3b4b4c108a84a096404ef5afce60127e56f14b3",
+      "unchanged": true
+    }
+  },
+  "added": [
+    "src/lanthia/real_data.py",
+    "demo.ipynb",
+    "tests/test_real_data.py"
+  ],
+  "note": "Core baseline and synthetic notebook unchanged; Ollama adapter moved byte-for-byte into package. Public exports and docs updated.",
+  "removed_duplicate_or_legacy_notebooks": [
+    "demo_free/agent_ablation.ipynb",
+    "demo_free/knowledge_benchmark.ipynb",
+    "demo_free/demo_competitive_v0311.ipynb",
+    "demo_free/gene_panel_ablation.ipynb",
+    "demo_free/blind_program_benchmark.ipynb",
+    "demo_free/hypothesis_benchmark.ipynb",
+    "demo_free/demo_ablation_v039.ipynb",
+    "demo_free/demo_blind_programs_v0312.ipynb",
+    "notebooks/demo.ipynb",
+    "notebooks/demo_lanthia.ipynb",
+    "notebooks/synthetic_benchmark.ipynb"
+  ],
+  "added_sha256": {
+    "src/lanthia/real_data.py": "d470bdecd7c2e60fa751c447643cde951d1b23153c19c57811cb4bd678d5b97d",
+    "demo.ipynb": "ea682fdd35be8ce7ac80000c737cb4f0045c85c2eca157c9b9c972c10a41cc78",
+    "tests/test_real_data.py": "f8de9b5b9c143a3234e909769e2eca91e6cd90bbb6e471c909e6e1d2e985ea3d"
+  }
+}

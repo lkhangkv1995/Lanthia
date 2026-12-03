@@ -1,0 +1,38 @@
+{
+  "version": "0.4.0",
+  "parent_version": "0.3.13",
+  "parent_archive_sha256": "89bc131455d82b523ab9535738c18187489c5d4f1b7ec8ad85f875da45bd1279",
+  "changed_files": [
+    "README.md",
+    "demo_free/README.md",
+    "demo_free/demo_free.ipynb",
+    "demo_free/knowledge_benchmark.ipynb",
+    "pyproject.toml",
+    "src/lanthia/__init__.py",
+    "src/lanthia/knowledge_benchmark.py"
+  ],
+  "preserved_source_sha256": {
+    "demo_free/ollama_backend.py": "1651f7542c1fc0aa28a8955b2d39da371e15fbf2baed3f099e6892dea6e71568",
+    "knowledge/README.md": "19f2cac0db606a47ee745694e53c2ffc4e5ef124948bbe851d8376bc045c972d",
+    "knowledge/import_markers.py": "14dd978c8da4ce9a0e9e4244507f04e65a4acfef44ca6c4ea60a22f99b74351d",
+    "knowledge/starter_markers.tsv": "a7d9c10bdb1da37e8fdc1de3bc94098c7ab5c43dab90a7d33a5f99724ff0adb0",
+    "src/lanthia/ablation.py": "bd7152983e4706f1d442371d901914f6d42b49ddfc533f5de772ee13f7430b4d",
+    "src/lanthia/agents.py": "d4e740b76f1210305fce3dcc4e6adfdd012c93f07ed6ef49abb5595726dd6cf2",
+    "src/lanthia/backends.py": "ff962d29ee5c42409420d769a8b63779713c8128c8f4c3419939474ea3060e5d",
+    "src/lanthia/benchmark.py": "d3ebf7852a8844c9dfe8d5385de12c9361a50e22061379a403e1b3f172ac8ffd",
+    "src/lanthia/blind_programs.py": "8aaa9b87715397ae83ae2c4c13420c9229528b6375947326158a356455e122b1",
+    "src/lanthia/calibrator.py": "6c8c5ac3aca44b33f9b9cb6e7bfe0fd1195a75474ae4e8969be1244e2ee97dfe",
+    "src/lanthia/cli.py": "653ce6c133c59d0df3850379347fdc580c17bfec344b2c2c63e7e0ec312e9b47",
+    "src/lanthia/heterogeneity.py": "0420805a25661f8a52e82acd093476238ac0dc45e3b0e7a86f060a887bfeb58f",
+    "src/lanthia/hypotheses.py": "0327881b5d1ed4ff64f46493c8395003ebd7c3efd3dda4d7f7772657c2337961",
+    "src/lanthia/knowledge.py": "f14241333d340cceec9f1536381fd3b9bbfec3a8f4da968af0308fbc1ddf3a5a",
+    "src/lanthia/prompts.py": "ac0ee29ec2b324c712d3a6454a3ab7717eb148cdf7da53b6ce57d1e39e418d4e",
+    "src/lanthia/receiver.py": "584c0056764b73e553f2ddd7819798428c763dcfd6808b0b2ee2a403db4fbe5a",
+    "src/lanthia/schemas.py": "ece8292eb066f0417f48ef5f5f2ac14fb511d284ebe4510bdcd66b6f36dbfa75",
+    "src/lanthia/simulation.py": "cb7d18ad51e75fe4cbb3949f0a9a9117959e5a76b44ae90c6cdf5ff825dd2b46",
+    "src/lanthia/workflow.py": "8823eb33ac2d6567b7bb1bfd5185304d73d884e8ab2f2e41e10975aeabb5e6b3"
+  },
+  "default_kit": "hard",
+  "seed": 42,
+  "model": "qwen2.5:3b"
+}

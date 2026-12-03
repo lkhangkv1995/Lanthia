@@ -1,0 +1,429 @@
+gene	cell_type	species	tissue	lineage	source	evidence
+CD3D	T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD3E	T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD3G	T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TRAC	T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD247	T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+LCK	T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD2	T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD5	T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD3D	CD4 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD4	CD4 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+IL7R	CD4 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CCR7	CD4 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+LTB	CD4 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+MAL	CD4 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD3D	CD8 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD8A	CD8 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD8B	CD8 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TRAC	CD8 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CCL5	CD8 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+GZMK	CD8 T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+FOXP3	Regulatory T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+IL2RA	Regulatory T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CTLA4	Regulatory T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+IKZF2	Regulatory T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TIGIT	Regulatory T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TRDC	Gamma delta T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TRGC1	Gamma delta T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TRGC2	Gamma delta T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD3D	Gamma delta T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD3E	Gamma delta T cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD19	B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+MS4A1	B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD79A	B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD79B	B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD22	B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+PAX5	B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+BANK1	B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD74	B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD27	Memory B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD79A	Memory B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+MS4A1	Memory B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TNFRSF13B	Memory B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+AIM2	Memory B cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+SDC1	Plasma cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+MZB1	Plasma cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+JCHAIN	Plasma cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+PRDM1	Plasma cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+XBP1	Plasma cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TNFRSF17	Plasma cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+DERL3	Plasma cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+NCR1	NK cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+KLRD1	NK cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+NKG7	NK cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+GNLY	NK cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+PRF1	NK cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+KLRF1	NK cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+FCGR3A	NK cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+FCN1	Monocyte	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+VCAN	Monocyte	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD14	Monocyte	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+LST1	Monocyte	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+S100A8	Monocyte	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+S100A9	Monocyte	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CCR2	Monocyte	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+C1QA	Macrophage	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+C1QB	Macrophage	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+C1QC	Macrophage	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD68	Macrophage	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD163	Macrophage	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+MRC1	Macrophage	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+MSR1	Macrophage	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+APOE	Macrophage	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD1C	Dendritic cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+FCER1A	Dendritic cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CLEC10A	Dendritic cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD1E	Dendritic cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+HLA-DRA	Dendritic cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CLEC9A	Conventional dendritic cell 1	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+XCR1	Conventional dendritic cell 1	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+BATF3	Conventional dendritic cell 1	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CADM1	Conventional dendritic cell 1	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CLEC4C	Plasmacytoid dendritic cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+IL3RA	Plasmacytoid dendritic cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+GZMB	Plasmacytoid dendritic cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TCF4	Plasmacytoid dendritic cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+SPIB	Plasmacytoid dendritic cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+FCGR3B	Neutrophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CSF3R	Neutrophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CXCR2	Neutrophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+S100A12	Neutrophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CEACAM8	Neutrophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+MPO	Neutrophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+ELANE	Neutrophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CLC	Eosinophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+EPX	Eosinophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+PRG2	Eosinophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CCR3	Eosinophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+IL5RA	Eosinophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+SIGLEC8	Eosinophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+HDC	Basophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+MS4A2	Basophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+IL3RA	Basophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CLC	Basophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CCR3	Basophil	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+KIT	Mast cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TPSAB1	Mast cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TPSB2	Mast cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CPA3	Mast cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+HDC	Mast cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+MS4A2	Mast cell	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+PF4	Megakaryocyte	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+PPBP	Megakaryocyte	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+ITGA2B	Megakaryocyte	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+GP9	Megakaryocyte	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+GP1BA	Megakaryocyte	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+NRGN	Megakaryocyte	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+PF4	Platelet	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+PPBP	Platelet	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+GP9	Platelet	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+ITGA2B	Platelet	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+GP1BB	Platelet	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+HBB	Erythroid cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+HBA1	Erythroid cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+HBA2	Erythroid cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+GYPA	Erythroid cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+ALAS2	Erythroid cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+AHSP	Erythroid cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+KLF1	Erythroid cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD34	Hematopoietic stem cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+HLF	Hematopoietic stem cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+MECOM	Hematopoietic stem cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+SPINK2	Hematopoietic stem cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+KIT	Hematopoietic stem cell	human	general	blood	LANTHIA starter v0.3.13	author-generated; not independently curated
+COL1A1	Fibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+COL1A2	Fibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+COL3A1	Fibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+DCN	Fibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+LUM	Fibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+PDGFRA	Fibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+DPT	Fibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+PI16	Fibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+FAP	CAF	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+POSTN	CAF	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+COL11A1	CAF	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+THY1	CAF	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+COL1A1	CAF	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+COL1A2	CAF	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+DCN	CAF	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+LUM	CAF	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+ACTA2	Myofibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+TAGLN	Myofibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+MYL9	Myofibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+COL1A1	Myofibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+POSTN	Myofibroblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+RGS5	Pericyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+CSPG4	Pericyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+PDGFRB	Pericyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+ABCC9	Pericyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+KCNJ8	Pericyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+MCAM	Pericyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+NOTCH3	Pericyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+MYH11	Smooth muscle cell	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+ACTA2	Smooth muscle cell	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+TAGLN	Smooth muscle cell	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+CNN1	Smooth muscle cell	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+LMOD1	Smooth muscle cell	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+ACTG2	Smooth muscle cell	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+PECAM1	Endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+VWF	Endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+CDH5	Endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+KDR	Endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+EMCN	Endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+CLDN5	Endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+ESAM	Endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+PROX1	Lymphatic endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+LYVE1	Lymphatic endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+FLT4	Lymphatic endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+PDPN	Lymphatic endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+CCL21	Lymphatic endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+EFNB2	Arterial endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+SOX17	Arterial endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+GJA5	Arterial endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+BMX	Arterial endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+ACKR1	Venous endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+NR2F2	Venous endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+SELP	Venous endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+VWF	Venous endothelial cell	human	general	vascular	LANTHIA starter v0.3.13	author-generated; not independently curated
+ADIPOQ	Adipocyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+PLIN1	Adipocyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+FABP4	Adipocyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+LPL	Adipocyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+LEP	Adipocyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+CIDEC	Adipocyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+COL2A1	Chondrocyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+ACAN	Chondrocyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+SOX9	Chondrocyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+COMP	Chondrocyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+COL9A1	Chondrocyte	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+ALPL	Osteoblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+BGLAP	Osteoblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+SP7	Osteoblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+RUNX2	Osteoblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+COL1A1	Osteoblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+IBSP	Osteoblast	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+ACP5	Osteoclast	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CTSK	Osteoclast	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+DCSTAMP	Osteoclast	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+ATP6V0D2	Osteoclast	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+EPCAM	Epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT8	Epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT18	Epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT19	Epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CDH1	Epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CLDN4	Epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT5	Basal epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT14	Basal epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+TP63	Basal epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT15	Basal epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+EPCAM	Cycling epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT8	Cycling epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT18	Cycling epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+MKI67	Cycling epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+TOP2A	Cycling epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+UBE2C	Cycling epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT1	Keratinocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT10	Keratinocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT5	Keratinocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT14	Keratinocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+IVL	Keratinocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+FLG	Keratinocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+MLANA	Melanocyte	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+PMEL	Melanocyte	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+TYR	Melanocyte	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+DCT	Melanocyte	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+MITF	Melanocyte	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+ALPI	Enterocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+FABP1	Enterocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+FABP2	Enterocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SI	Enterocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+APOA4	Enterocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+VIL1	Enterocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+MUC2	Goblet cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SPDEF	Goblet cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+TFF3	Goblet cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CLCA1	Goblet cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+AGR2	Goblet cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+DEFA5	Paneth cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+DEFA6	Paneth cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+LYZ	Paneth cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+REG3A	Paneth cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+POU2F3	Tuft cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+TRPM5	Tuft cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+AVIL	Tuft cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+DCLK1	Tuft cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CHGA	Enteroendocrine cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CHGB	Enteroendocrine cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+NEUROD1	Enteroendocrine cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+INSM1	Enteroendocrine cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+PCSK1	Enteroendocrine cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+LGR5	Intestinal stem cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+OLFM4	Intestinal stem cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+ASCL2	Intestinal stem cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SMOC2	Intestinal stem cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+ALB	Hepatocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+TTR	Hepatocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+APOA1	Hepatocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+ASGR1	Hepatocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CYP3A4	Hepatocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT7	Cholangiocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT19	Cholangiocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SOX9	Cholangiocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+EPCAM	Cholangiocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SPP1	Cholangiocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+PRSS1	Acinar cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CPA1	Acinar cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+AMY2A	Acinar cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CTRB1	Acinar cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+PNLIP	Acinar cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT19	Pancreatic ductal cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT7	Pancreatic ductal cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CFTR	Pancreatic ductal cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+MUC1	Pancreatic ductal cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SPP1	Pancreatic ductal cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+INS	Pancreatic beta cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+IAPP	Pancreatic beta cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+PCSK1	Pancreatic beta cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+MAFA	Pancreatic beta cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+GCG	Pancreatic alpha cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+ARX	Pancreatic alpha cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+MAFB	Pancreatic alpha cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+SST	Pancreatic delta cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+HHEX	Pancreatic delta cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+AGER	Alveolar type 1 cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CAV1	Alveolar type 1 cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+PDPN	Alveolar type 1 cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+AQP5	Alveolar type 1 cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+HOPX	Alveolar type 1 cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SFTPC	Alveolar type 2 cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SFTPB	Alveolar type 2 cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SFTPA1	Alveolar type 2 cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+ABCA3	Alveolar type 2 cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+NAPSA	Alveolar type 2 cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SCGB1A1	Club cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SCGB3A1	Club cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CYP2F1	Club cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+FOXJ1	Ciliated epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+PIFO	Ciliated epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+TPPP3	Ciliated epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+DNAH5	Ciliated epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+RSPH1	Ciliated epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+NPHS1	Podocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+NPHS2	Podocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+PODXL	Podocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+WT1	Podocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SYNPO	Podocyte	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SLC34A1	Proximal tubule cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+LRP2	Proximal tubule cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+CUBN	Proximal tubule cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SLC5A2	Proximal tubule cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+AQP1	Proximal tubule cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+AQP2	Collecting duct principal cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+AQP3	Collecting duct principal cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+AVPR2	Collecting duct principal cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+SCNN1G	Collecting duct principal cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+TNNT2	Cardiomyocyte	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+TNNI3	Cardiomyocyte	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+MYH6	Cardiomyocyte	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+MYH7	Cardiomyocyte	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+ACTC1	Cardiomyocyte	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+ACTA1	Skeletal muscle cell	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+MYH1	Skeletal muscle cell	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+MYH2	Skeletal muscle cell	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+TNNT3	Skeletal muscle cell	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+CKM	Skeletal muscle cell	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+PAX7	Satellite cell	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+MYF5	Satellite cell	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+NCAM1	Satellite cell	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+VCAM1	Satellite cell	human	general	muscle	LANTHIA starter v0.3.13	author-generated; not independently curated
+RBFOX3	Neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+SNAP25	Neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+SYT1	Neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+MAP2	Neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+STMN2	Neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+SLC17A7	Excitatory neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+SLC17A6	Excitatory neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+CAMK2A	Excitatory neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+SATB2	Excitatory neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+GAD1	Inhibitory neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+GAD2	Inhibitory neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+SLC32A1	Inhibitory neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+DLX1	Inhibitory neuron	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+GFAP	Astrocyte	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+AQP4	Astrocyte	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+ALDH1L1	Astrocyte	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+SLC1A3	Astrocyte	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+SLC1A2	Astrocyte	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+MBP	Oligodendrocyte	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+PLP1	Oligodendrocyte	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+MOG	Oligodendrocyte	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+MAG	Oligodendrocyte	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+MOBP	Oligodendrocyte	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+PDGFRA	Oligodendrocyte precursor cell	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+CSPG4	Oligodendrocyte precursor cell	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+OLIG1	Oligodendrocyte precursor cell	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+OLIG2	Oligodendrocyte precursor cell	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+P2RY12	Microglia	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+TMEM119	Microglia	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+CX3CR1	Microglia	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+C1QA	Microglia	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+AIF1	Microglia	human	general	immune	LANTHIA starter v0.3.13	author-generated; not independently curated
+SOX10	Schwann cell	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+S100B	Schwann cell	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+MPZ	Schwann cell	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+PMP22	Schwann cell	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+PLP1	Schwann cell	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+FOXJ1	Ependymal cell	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+PIFO	Ependymal cell	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+CD24	Ependymal cell	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+TPPP3	Ependymal cell	human	general	neural	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT7	Trophoblast	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+GATA3	Trophoblast	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+TFAP2C	Trophoblast	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT8	Trophoblast	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT8	Luminal mammary epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT18	Luminal mammary epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT19	Luminal mammary epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+EPCAM	Luminal mammary epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+ESR1	Luminal mammary epithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT5	Myoepithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT14	Myoepithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+ACTA2	Myoepithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+TP63	Myoepithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+MYLK	Myoepithelial cell	human	general	epithelial	LANTHIA starter v0.3.13	author-generated; not independently curated
+TG	Thyroid follicular cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+TPO	Thyroid follicular cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+SLC5A5	Thyroid follicular cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+PAX8	Thyroid follicular cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+TSHR	Thyroid follicular cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+STAR	Adrenal cortical cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+CYP11A1	Adrenal cortical cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+CYP17A1	Adrenal cortical cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+MC2R	Adrenal cortical cell	human	general	endocrine	LANTHIA starter v0.3.13	author-generated; not independently curated
+CHGA	Chromaffin cell	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+CHGB	Chromaffin cell	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+TH	Chromaffin cell	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+DBH	Chromaffin cell	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+PNMT	Chromaffin cell	human	general	neural crest	LANTHIA starter v0.3.13	author-generated; not independently curated
+MSLN	Mesothelial cell	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+WT1	Mesothelial cell	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+CALB2	Mesothelial cell	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+UPK3B	Mesothelial cell	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+KRT8	Mesothelial cell	human	general	stromal	LANTHIA starter v0.3.13	author-generated; not independently curated
+DDX4	Spermatogonium	human	general	germ	LANTHIA starter v0.3.13	author-generated; not independently curated
+DAZL	Spermatogonium	human	general	germ	LANTHIA starter v0.3.13	author-generated; not independently curated
+UTF1	Spermatogonium	human	general	germ	LANTHIA starter v0.3.13	author-generated; not independently curated
+GFRA1	Spermatogonium	human	general	germ	LANTHIA starter v0.3.13	author-generated; not independently curated
+SOX9	Sertoli cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated
+AMH	Sertoli cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated
+CLDN11	Sertoli cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated
+WT1	Sertoli cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated
+STAR	Leydig cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated
+INSL3	Leydig cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated
+CYP11A1	Leydig cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated
+HSD3B2	Leydig cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated
+FOXL2	Granulosa cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated
+FSHR	Granulosa cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated
+CYP19A1	Granulosa cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated
+AMH	Granulosa cell	human	general	gonadal	LANTHIA starter v0.3.13	author-generated; not independently curated

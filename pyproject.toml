@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lanthia"
+version = "1.0.0"
+description = "LLM-based Agent Network for Transcriptomic Heterogeneity, Identity, and Annotation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "LANTHIA contributors"}]
+dependencies = [
+  "anndata>=0.10",
+  "scanpy>=1.10,<1.12",
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.10",
+  "scikit-learn>=1.2",
+  "igraph>=0.11",
+  "leidenalg>=0.10",
+  "matplotlib>=3.7",
+  "seaborn>=0.12",
+]
+
+[project.optional-dependencies]
+llm = ["openai>=1.40"]
+batch = ["harmonypy>=0.0.10"]
+notebook = ["jupyterlab>=4", "ipykernel>=6"]
+dev = ["pytest>=8", "nbformat>=5", "ruff>=0.6"]
+all = ["openai>=1.40", "harmonypy>=0.0.10", "jupyterlab>=4", "ipykernel>=6", "pytest>=8", "nbformat>=5"]
+
+[project.scripts]
+lanthia = "lanthia.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+lanthia = ["resources/*.tsv"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+

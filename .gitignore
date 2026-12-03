@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env
+.ipynb_checkpoints/
+dist/
+build/
+results/
+data/
+*.h5ad
+*.h5
+*.loom
+*.parquet
+
+
+# Locally imported third-party marker resources
+knowledge/*.tsv
+!knowledge/starter_markers.tsv
+knowledge/*.tsv.gz
+knowledge/*.manifest.json
+
+# Large atlas files, generated benchmark output and local environments
+benchmarks/
+*.h5ad.part
+*.h5ad.tmp
+*.h5ad.tmp.h5ad
+*.hdf5
+*.zarr/
+.DS_Store
+.env.*
+demo_data/*
+!demo_data/README.md
